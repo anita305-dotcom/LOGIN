@@ -1,0 +1,39 @@
+html body{
+    background-color: darkcyan;
+}
+
+#lo{
+    text-align: center;
+}
+#frm{
+     display: flex;
+     flex-direction: column;
+     justify-self: center;
+     margin-left: 85px;
+}
+
+#for input{
+    width: 330px;
+    height: 30px;
+}
+#for label{
+    font-weight: bold;
+}
+#but{
+    height: 35px;
+    background-color: darkcyan;
+    border: none;
+    width: 337px;
+}
+
+.log{
+    background-color: white;
+     display: flex;
+     flex-direction: column;
+     justify-self: center;
+    box-shadow: 2px 4px 8px #000;
+    width: 500px;
+    height: 500px;
+    border-radius: 8px;
+    margin-top: 30px;
+}
